@@ -59,10 +59,9 @@ Built over 4 months in Vanilla TypeScript with Auth0-scoped storage, automatic s
 ## Achievements
 
 - **Winner, Prayas Tech Hackathon (Plaksha University)** — 1st out of 150 teams (150 → Top 50 → Top 5 → Winner) with Ziro · Sep 2026
-- **Winner, ACM Ideathon — Smart India Hackathon 2026** — 1st out of 20 teams at NMIMS Chandigarh with Sanket, selected for SIH 2026 · Sep 2026
+- **Winner, ACM Ideathon — Smart India Hackathon 2026** — Out of 20 teams at NMIMS Chandigarh with Sanket, selected for SIH 2026 · Sep 2026
 - **Winner, AI Ideathon (NMIMS Chandigarh)** — 1st out of 11 teams in 10 hours with CrossCheck · Oct 2026
-- **Top 30, HackShift-IIITD (IIIT Delhi)** — progressed from 2,000 teams to Top 220 offline and Top 30 overall with KIN · Oct 2026
-- **Top 12, StoxraHack 2026** — final round out of 800+ teams (3,500+ participants) with FinWise AI · Aug 2026
+- **Top 6, StoxraHack 2026** — final round out of 800+ teams (3,500+ participants) with FinWise AI · Aug 2026
 - **Rank 67, Confluence 2.0 (SRM IST)** — 81-hour national hackathon out of 500+ teams (2,000+ participants) with Lumiere · Jun 2026
 
 ## Leadership
