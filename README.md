@@ -4,43 +4,51 @@ I build full-stack web apps, AI pipelines, and fintech systems from scratch. Sec
 
 **Open to software engineering internships and collaborations**, remote or in India.
 
-**[Portfolio](https://parteekgarg.me)** · **[Resume (PDF)](https://www.parteekgarg.in/ParteekGarg_Resume.pdf)**
+### [Portfolio](https://parteekgarg.me) · [Resume (PDF)](https://www.parteekgarg.in/ParteekGarg_Resume.pdf)
 
 [LinkedIn](https://www.linkedin.com/in/parteek1907/) · [X](https://twitter.com/parteek1907) · [LeetCode](https://leetcode.com/parteek1907) · [Email](mailto:gargparteek1907@gmail.com)
 
 ## Projects
 
-**[Veralon](https://github.com/parteek1907/Veralon)**: checks text, URLs, PDFs, and images against up to 30 deduplicated sources instead of trusting a single LLM answer.<br>
+### [Veralon](https://github.com/parteek1907/Veralon)
+Checks text, URLs, PDFs, and images against up to 30 deduplicated sources instead of trusting a single LLM answer.<br>
 Runs a deterministic 13-step RAG pipeline with an 8-component 100-point scoring engine and SHA-256 audit trails.<br>
-<sub>TypeScript, React, Node.js, Express, Supabase, Groq</sub>
+*TypeScript · React · Node.js · Express · Supabase · Groq*
 
-**[Ziro](https://github.com/parteek1907/ziro)**: a fintech platform built for offline transactions, smart settlement, and AI-driven payment protection.<br>
+### [Ziro](https://github.com/parteek1907/ziro)
+A fintech platform built for offline transactions, smart settlement, and AI-driven payment protection.<br>
 Led the team to build and ship the full payment and reputation workflow in 24 hours.<br>
-<sub>Next.js, TypeScript, FastAPI, Python</sub>
+*Next.js · TypeScript · FastAPI · Python*
 
-**[KIN](https://parteekgarg.me)**: a proof-of-work network connecting students, alumni, and founders through verified expertise and explainable talent matching.<br>
+### [KIN](https://parteekgarg.me)
+A proof-of-work network connecting students, alumni, and founders through verified expertise and explainable talent matching.<br>
 Replaced static directories with graph-based relationships and persistent backend workflows, built in 24 hours.<br>
-<sub>Next.js, TypeScript, React, FastAPI</sub>
+*Next.js · TypeScript · React · FastAPI*
 
-**[CrossCheck](https://parteekgarg.me)**: turns multilingual WhatsApp voice notes, screenshots, messages, and links from scam victims into structured incident reports.<br>
+### [CrossCheck](https://parteekgarg.me)
+Turns multilingual WhatsApp voice notes, screenshots, messages, and links from scam victims into structured incident reports.<br>
 Built in 10 hours to speed up bank and cybercrime escalation during the critical recovery window.<br>
-<sub>Next.js, TypeScript, WhatsApp Business API, NLP</sub>
+*Next.js · TypeScript · WhatsApp Business API · NLP*
 
-**[FinWise AI](https://github.com/parteek1907/finwise-ai)**: a personal finance platform combining interactive courses, paper trading, vision-based scam detection, and a contextual AI mentor.<br>
+### [FinWise AI](https://github.com/parteek1907/finwise-ai)
+A personal finance platform combining interactive courses, paper trading, vision-based scam detection, and a contextual AI mentor.<br>
 Built in 48 hours as Team Lead across frontend, market simulation, and LLM workflows.<br>
-<sub>Next.js, React, TypeScript, FastAPI, Python, Groq, Gemini</sub>
+*Next.js · React · TypeScript · FastAPI · Python · Groq · Gemini*
 
-**[Sanket](https://github.com/adityaa6060/SANKET)**: a mobile-first ocean and coastal safety platform for citizen hazard reporting, geospatial risk analysis, and emergency alerts.<br>
+### [Sanket](https://github.com/adityaa6060/SANKET)
+A mobile-first ocean and coastal safety platform for citizen hazard reporting, geospatial risk analysis, and emergency alerts.<br>
 Built the Android client and paired field reporting with AI-assisted hazard classification.<br>
-<sub>Flutter, Dart, FastAPI, Python</sub>
+*Flutter · Dart · FastAPI · Python*
 
-**[Lumiere](https://github.com/parteek1907/lumiere)**: detects and prevents duplicate patient records in real time across healthcare systems.<br>
+### [Lumiere](https://github.com/parteek1907/lumiere)
+Detects and prevents duplicate patient records in real time across healthcare systems.<br>
 Uses privacy-first hybrid matching, confidence scoring, and a human-in-the-loop review queue.<br>
-<sub>Next.js, React, FastAPI, PostgreSQL</sub>
+*Next.js · React · FastAPI · PostgreSQL*
 
-**[Campus Care](https://parteekgarg.me)**: a fully client-side academic tracker for attendance, CGPA/SGPA calculation, and multi-semester what-if scenarios.<br>
+### [Campus Care](https://parteekgarg.me)
+A fully client-side academic tracker for attendance, CGPA/SGPA calculation, and multi-semester what-if scenarios.<br>
 Built over 4 months in Vanilla TypeScript with Auth0-scoped storage, automatic schema migration, and Playwright E2E tests.<br>
-<sub>TypeScript, Auth0, Playwright</sub>
+*TypeScript · Auth0 · Playwright*
 
 ## Other builds
 
