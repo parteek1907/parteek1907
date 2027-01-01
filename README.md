@@ -1,217 +1,65 @@
-<div align="center">
-  <img src="https://res.cloudinary.com/dwuekr7bo/image/upload/v1769767828/github_banner_pcie3d.jpg" alt="Profile Banner" width="100%" />
-</div>
+# Parteek Garg
 
-<br/>
+I build full-stack web apps, AI pipelines, and fintech systems from scratch. Second-year B.Tech student in Computer Science and Data Science at NMIMS Chandigarh (2025–2029), based in Chandigarh, India.
 
-<div align="center">
+**Open to software engineering internships and collaborations**, remote or in India.
 
-# Hi, I'm Parteek Garg 👋
+**[Portfolio](https://parteekgarg.me)** · **[Resume (PDF)](https://www.parteekgarg.in/ParteekGarg_Resume.pdf)**
 
-### CS & Data Science Student · Builder · Problem Solver
+[LinkedIn](https://www.linkedin.com/in/parteek1907/) · [X](https://twitter.com/parteek1907) · [LeetCode](https://leetcode.com/parteek1907) · [Email](mailto:gargparteek1907@gmail.com)
 
-[![Typing SVG](https://readme-typing-svg.demolab.com?font=Fira+Code&size=18&pause=1000&color=00D4AA&center=true&vCenter=true&width=600&lines=Building+practical+systems+from+scratch;Full-Stack+Development+%7C+AI+%7C+FinTech;Turning+ideas+into+working+products)](https://git.io/typing-svg)
+## Projects
 
-</div>
+**[Veralon](https://github.com/parteek1907/Veralon)**: checks text, URLs, PDFs, and images against up to 30 deduplicated sources instead of trusting a single LLM answer.<br>
+Runs a deterministic 13-step RAG pipeline with an 8-component 100-point scoring engine and SHA-256 audit trails.<br>
+<sub>TypeScript, React, Node.js, Express, Supabase, Groq</sub>
 
----
+**[Ziro](https://github.com/parteek1907/ziro)**: a fintech platform built for offline transactions, smart settlement, and AI-driven payment protection.<br>
+Led the team to build and ship the full payment and reputation workflow in 24 hours.<br>
+<sub>Next.js, TypeScript, FastAPI, Python</sub>
 
-## 🧑‍💻 About Me
+**[KIN](https://parteekgarg.me)**: a proof-of-work network connecting students, alumni, and founders through verified expertise and explainable talent matching.<br>
+Replaced static directories with graph-based relationships and persistent backend workflows, built in 24 hours.<br>
+<sub>Next.js, TypeScript, React, FastAPI</sub>
 
-I'm a B.Tech CSE (Data Science) student at **NMIMS Chandigarh** focused on building practical software products that solve real-world problems.
+**[CrossCheck](https://parteekgarg.me)**: turns multilingual WhatsApp voice notes, screenshots, messages, and links from scam victims into structured incident reports.<br>
+Built in 10 hours to speed up bank and cybercrime escalation during the critical recovery window.<br>
+<sub>Next.js, TypeScript, WhatsApp Business API, NLP</sub>
 
-I work across **full-stack development, AI-powered applications, FinTech, backend systems, and technical research**. My projects range from credibility verification and healthcare intelligence to financial technology, payment security, and environmental applications.
+**[FinWise AI](https://github.com/parteek1907/finwise-ai)**: a personal finance platform combining interactive courses, paper trading, vision-based scam detection, and a contextual AI mentor.<br>
+Built in 48 hours as Team Lead across frontend, market simulation, and LLM workflows.<br>
+<sub>Next.js, React, TypeScript, FastAPI, Python, Groq, Gemini</sub>
 
-My approach is simple — understand the problem, design the system, build it properly, and take it as far as possible.
+**[Sanket](https://github.com/adityaa6060/SANKET)**: a mobile-first ocean and coastal safety platform for citizen hazard reporting, geospatial risk analysis, and emergency alerts.<br>
+Built the Android client and paired field reporting with AI-assisted hazard classification.<br>
+<sub>Flutter, Dart, FastAPI, Python</sub>
 
-- 🏗️ Building full-stack applications with TypeScript, React, Node.js, Next.js, and modern backend technologies
-- 🧠 Exploring RAG pipelines, LLM integration, AI-powered systems, and intelligent decision-making
-- 💳 Building products around FinTech, payment security, financial education, and financial intelligence
-- ⚡ Experienced in rapid product development through hackathons and competitive technical events
-- 📍 Based in Chandigarh, India
+**[Lumiere](https://github.com/parteek1907/lumiere)**: detects and prevents duplicate patient records in real time across healthcare systems.<br>
+Uses privacy-first hybrid matching, confidence scoring, and a human-in-the-loop review queue.<br>
+<sub>Next.js, React, FastAPI, PostgreSQL</sub>
 
----
+**[Campus Care](https://parteekgarg.me)**: a fully client-side academic tracker for attendance, CGPA/SGPA calculation, and multi-semester what-if scenarios.<br>
+Built over 4 months in Vanilla TypeScript with Auth0-scoped storage, automatic schema migration, and Playwright E2E tests.<br>
+<sub>TypeScript, Auth0, Playwright</sub>
 
-## 🚀 Featured Projects
+## Other builds
 
-<table>
-<tr>
-<td width="50%" valign="top">
+- **[GitRevamp](https://github.com/parteek1907/gitrevamp)**: Manifest V3 Chrome extension adding repository health scores, lines-of-code stats, risk insights, and VS Code icons directly inside GitHub.
+- **[GreenTrace](https://github.com/parteek1907/GreenTrace)**: personal carbon footprint tracker with Carbon Twin simulations and generative Carbon Signatures (`Next.js`, `Framer Motion`, `Recharts`).
+- **[DNA Encoding](https://parteekgarg.me)**: interactive DNA data storage simulator that encodes text into custom nucleotide mappings with a live animated SVG double helix (`React`, `Express`).
 
-### 💰 [FinWise AI](https://github.com/parteek1907/finwise-ai)
-**AI-Powered Personal Finance Platform**
+## Achievements
 
-Full-stack financial platform combining AI-powered financial mentorship, vision-based scam detection, dynamic goal tracking, financial education, and interactive market experiences.
+- **Winner, Prayas Tech Hackathon (Plaksha University)** — 1st out of 150 teams (150 → Top 50 → Top 5 → Winner) with Ziro · Sep 2026
+- **Winner, ACM Ideathon — Smart India Hackathon 2026** — 1st out of 20 teams at NMIMS Chandigarh with Sanket, selected for SIH 2026 · Sep 2026
+- **Winner, AI Ideathon (NMIMS Chandigarh)** — 1st out of 11 teams in 10 hours with CrossCheck · Oct 2026
+- **Top 30, HackShift-IIITD (IIIT Delhi)** — progressed from 2,000 teams to Top 220 offline and Top 30 overall with KIN · Oct 2026
+- **Top 12, StoxraHack 2026** — final round out of 800+ teams (3,500+ participants) with FinWise AI · Aug 2026
+- **Rank 67, Confluence 2.0 (SRM IST)** — 81-hour national hackathon out of 500+ teams (2,000+ participants) with Lumiere · Jun 2026
 
-- AI Financial Mentor with personalized financial context
-- Vision-based Scam & Fraud Detection
-- Gamified financial learning and missions
-- Paper trading and market simulation
-- Financial health dashboard and goal tracking
+## Leadership
 
-`Next.js` `React` `FastAPI` `Python` `Groq` `Gemini`
+- **Industry Relations Head, Code2Career Club (NMIMS Chandigarh)**: led industry outreach and sponsorship negotiations for Anviksha: The Epoch 2026.
+- **Google Student Ambassador (GSAP 2026)**: representing Google developer programs and technical initiatives on campus.
 
-</td>
-<td width="50%" valign="top">
-
-### 💳 [Ziro](https://github.com/parteek1907/ziro)
-**Intelligent FinTech Platform**
-
-Intelligent fintech platform combining AI-powered payment security, smart settlement, offline transactions, and privacy-conscious financial reputation into a unified payment experience.
-
-- AI-powered payment security
-- Smart settlement
-- Offline transactions
-- Privacy-conscious financial reputation
-- Unified payment experience
-
-`FinTech` `AI` `Payments` `Security`
-
-</td>
-</tr>
-<tr>
-<td width="50%" valign="top">
-
-### 🌊 [Sanket](https://github.com/adityaa6060/SANKET)
-**Ocean & Coastal Safety Intelligence Platform**
-
-Ocean and coastal safety intelligence platform combining citizen hazard reporting, environmental intelligence, AI-assisted analysis, geospatial risk assessment, alerts, and emergency response.
-
-- Citizen hazard reporting
-- Environmental intelligence
-- AI-assisted analysis
-- Geospatial risk assessment
-- Alerts and emergency response
-
-`Android` `AI` `Geospatial` `Research`
-
-</td>
-<td width="50%" valign="top">
-
-### 🩺 [Lumiere](https://github.com/parteek1907/lumiere)
-**AI-Powered Patient Identity Resolution**
-
-Healthcare intelligence platform focused on detecting and preventing duplicate patient records using privacy-preserving hybrid matching and confidence-based scoring.
-
-- Real-time duplicate detection
-- Hybrid matching and confidence scoring
-- Privacy-preserving workflows
-- Human-in-the-loop validation
-
-`Python` `FastAPI` `Next.js` `PostgreSQL`
-
-</td>
-</tr>
-<tr>
-<td width="50%" valign="top">
-
-### 🔍 [Veralon](https://github.com/parteek1907/Veralon)
-**Credibility Intelligence Platform**
-
-RAG-based claim verification system that evaluates information against multiple sources using structured evidence retrieval and deterministic scoring.
-
-- Multi-source evidence retrieval
-- Structured evidence clustering
-- Deterministic credibility scoring
-- Transparent verification workflow
-
-`TypeScript` `React` `Node.js` `Express` `Supabase` `Groq`
-
-</td>
-<td width="50%" valign="top">
-
-### 🍃 [GreenTrace](https://github.com/parteek1907/GreenTrace)
-**Environmental Intelligence Platform**
-
-Personal sustainability platform focused on understanding and reducing individual environmental impact through interactive carbon tracking and visualization.
-
-- Carbon footprint tracking
-- Carbon Twin simulation
-- Generative Carbon Signatures
-- Interactive sustainability analytics
-
-`TypeScript` `Next.js` `Tailwind` `Framer Motion` `Recharts`
-
-</td>
-</tr>
-<tr>
-<td width="50%" valign="top">
-
-### 🔧 [GitRevamp](https://github.com/parteek1907/gitrevamp)
-**Supercharge Your GitHub Experience**
-
-Chrome extension that adds developer-focused utilities directly to GitHub's interface.
-
-- Repository health scoring
-- Lines of code statistics
-- Risk and repository insights
-- VS Code-style file icons
-- Manifest V3 architecture
-
-`JavaScript` `Chrome Extension` `Manifest V3` `CSS`
-
-</td>
-<td width="50%" valign="top">
-
-### 🚀 More Coming Soon
-**Always Building**
-
-Currently focused on:
-
-- AI-powered applications and intelligent systems
-- FinTech and payment technology
-- Full-stack product development
-- Backend architecture and APIs
-- Technical research and competitive development
-
-*Watch this space →* ⭐
-
-</td>
-</tr>
-</table>
-
----
-
-## 🛠️ Tech Stack
-
-<p align="center"><sub><b>LANGUAGES</b></sub></p>
-<p align="center">
-  <img src="https://skillicons.dev/icons?i=ts,js,py,java,c&theme=dark" alt="Languages" />
-</p>
-
-<p align="center"><sub><b>FRONTEND</b></sub></p>
-<p align="center">
-  <img src="https://skillicons.dev/icons?i=react,nextjs,vite,tailwind,html,css&theme=dark" alt="Frontend" />
-</p>
-
-<p align="center"><sub><b>BACKEND & DATABASE</b></sub></p>
-<p align="center">
-  <img src="https://skillicons.dev/icons?i=nodejs,express,fastapi,supabase,postgres&theme=dark" alt="Backend & Database" />
-</p>
-
-<p align="center"><sub><b>DEPLOYMENT & TOOLING</b></sub></p>
-<p align="center">
-  <img src="https://skillicons.dev/icons?i=git,github,vercel,netlify&theme=dark" alt="Deployment & Tooling" />
-</p>
-
-<p align="center">
-  <sub>Also working with Auth0 · Groq · Gemini · Playwright · Firebase</sub>
-</p>
-
----
-
-## 🌐 Connect
-<p align="center">
-  <a href="https://github.com/parteek1907"><img src="https://www.readmecodegen.com/api/social-icon?name=github&size=44&reverseBackground=true&link=https%3A%2F%2Fgithub.com%2Fparteek1907" alt="github" /></a>&nbsp;&nbsp;&nbsp;
-  <a href="https://www.linkedin.com/in/parteek1907/"><img src="https://www.readmecodegen.com/api/social-icon?name=linkedin&size=44&color=%233b82f6&link=https%3A%2F%2Fwww.linkedin.com%2Fin%2Fparteek1907%2F" alt="linkedin" /></a>&nbsp;&nbsp;&nbsp;
-  <a href="https://instagram.com/parteek1907"><img src="https://www.readmecodegen.com/api/social-icon?name=instagram&size=44&link=https%3A%2F%2Finstagram.com%2Fparteek1907" alt="instagram" /></a>&nbsp;&nbsp;&nbsp;
-  <a href="mailto:gargparteek1907@gmail.com"><img src="https://www.readmecodegen.com/api/social-icon?name=gmail&size=44&link=mailto%3Agargparteek1907%40gmail.com" alt="gmail" /></a>&nbsp;&nbsp;&nbsp;
-  <a href="https://twitter.com/parteek1907"><picture><source media="(prefers-color-scheme: dark)" srcset="https://www.readmecodegen.com/api/social-icon?name=x&size=44&color=%23ffffff&link=https%3A%2F%2Ftwitter.com%2Fparteek1907"><img src="https://www.readmecodegen.com/api/social-icon?name=x&size=44&color=%23000000&link=https%3A%2F%2Ftwitter.com%2Fparteek1907" alt="x"></picture></a>&nbsp;&nbsp;&nbsp;
-  <a href="https://leetcode.com/parteek1907"><img src="https://www.readmecodegen.com/api/social-icon?name=leetcode&size=44&link=https%3A%2F%2Fleetcode.com%2Fparteek1907" alt="leetcode" /></a>
-</p>
-
----
-
-<div align="center">
-  <sub>Building practical systems. Learning by shipping.</sub>
-</div>
+Certified in **Oracle Cloud Infrastructure Foundations & AI Foundations** (Oracle), **Machine Learning for Data Science Projects** (IBM), and **Data Analytics Essentials** (Cisco).
